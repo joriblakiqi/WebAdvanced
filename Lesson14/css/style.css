@@ -1,0 +1,42 @@
+article p{
+    color: white;
+    background-color: blue;
+    padding: 20px;
+    text-decoration: underline;
+}
+
+article > p{
+    background-color: red;
+}
+
+article ~ p{
+    padding: 20px;
+    background-color: blueviolet;
+}
+
+article + p {
+    background-color: orange;
+}
+
+input :out-of-range{
+    border: 3px solid red;
+}
+
+span :first-of-type{
+    background-color: black;
+    color: white;
+    padding: 10px;
+
+}
+
+form{
+    margin: 20px;
+}
+
+input :invalid{
+    border: 2px solid red;
+}
+
+input :valid{
+    border: 2px solid green;
+}
